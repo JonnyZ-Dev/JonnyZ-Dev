@@ -8,7 +8,7 @@ Desenvolvo produtos digitais completos em produção — de plataformas SaaS e s
 
 ### Áreas de atuação
 
-- **SaaS & Aplicações Web:** arquitetura completa em **Next.js, React, TypeScript e Tailwind CSS**, com PWA mobile, painéis administrativos, PostgreSQL/Supabase e deploy em Docker e Vercel.
+- **SaaS & Aplicações Web:** arquitetura multi-serviço em **Next.js, React, TypeScript e Tailwind CSS**, com PostgreSQL, orquestração Docker multi-cliente (`dockerode`) e painéis administrativos.
 - **IA & Automação de Atendimento:** assistentes multi-canal para **WhatsApp (Baileys)** integrados à **Google Gemini API**, com sistema de tickets, transcrição de áudios e análise de imagens/comprovantes.
 - **Desktop & Ferramentas Windows:** utilitários nativos e overlays leves com **Electron**, **Python (PyQt6)** e **FFmpeg**, focados em baixa latência e funcionamento offline.
 
@@ -19,7 +19,9 @@ Desenvolvo produtos digitais completos em produção — de plataformas SaaS e s
 | Projeto | Descrição | Stack | Status |
 |---|---|---|---|
 | **[JDEX Overlay](https://github.com/JonnyZ-Dev/jdex-pokedex)** | Pokédex Gaming HUD flutuante para Windows (Always On Top, opacidade em tempo real, EVs, competitivo, Megas, PT-BR/EN e banco 100% offline) | `Electron` `Python` `JavaScript` `HTML/CSS` | Público • [Download](https://github.com/JonnyZ-Dev/jdex-pokedex/releases/latest) |
-| **SoftBarber** | Ecossistema SaaS para gestão de barbearias: vitrine PWA de agendamento, painel administrativo, controle de mensalistas e automação WhatsApp | `Next.js` `React` `TypeScript` `PostgreSQL` `Supabase` `Docker` | Em produção • [Case](https://gm-barbershop.vercel.app) |
+| **SoftBarber Cloud** | Plataforma SaaS multi-tenant para barbearias (App + Site): vitrine, agendador próprio, painel administrativo, gestão de mensalistas e financeiro | `Next.js` `React` `TypeScript` `Tailwind` `PostgreSQL` | Privado |
+| **SoftBarber Master** | Painel Super Admin e orquestrador Docker multi-cliente para provisionamento e gerenciamento de instâncias isoladas em produção | `Next.js` `TypeScript` `Dockerode` `PostgreSQL` `Docker` | Privado |
+| **SoftBarber WA Worker** | Serviço isolado de WhatsApp com 4 perfis de IA, atendimento automatizado, lembretes inteligentes e sincronização em tempo real | `Node.js` `TypeScript` `Baileys` `Gemini API` `PostgreSQL` | Privado |
 | **Assistente WhatsApp IA** | Ponte inteligente multi-assistente com tickets permanentes, transcrição de áudios, análise visual de fotos/comprovantes e respostas assistidas (`/ia`) | `Next.js` `TypeScript` `Baileys` `Gemini API` `SQLite` `Docker` | Privado |
 | **Studio Gravador & Editor** | Software nativo Windows para gravação de tela com hotkeys globais e editor de vídeo não-linear (NLE) em timeline com cortes e renderização rápida | `Python` `PyQt6` `FFmpeg` | Privado |
 
@@ -44,10 +46,8 @@ Desenvolvo produtos digitais completos em produção — de plataformas SaaS e s
 
 **Dados & Infraestrutura**  
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=4169E1)
-![Supabase](https://img.shields.io/badge/Supabase-161b22?style=flat-square&logo=supabase&logoColor=3ECF8E)
 ![SQLite](https://img.shields.io/badge/SQLite-161b22?style=flat-square&logo=sqlite&logoColor=003B57)
 ![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED)
-![Vercel](https://img.shields.io/badge/Vercel-161b22?style=flat-square&logo=vercel&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=F05032)
 
 ---
