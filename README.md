@@ -1,33 +1,33 @@
 # Jhonata Araujo (`JonnyZ-Dev`)
 
-**Desenvolvedor Full Stack · SaaS · Automação com IA · Apps Desktop Windows**
+**Desenvolvedor Full Stack · Web, WhatsApp/IA e Desktop Windows**
 
-Desenvolvo produtos digitais completos em produção — de plataformas SaaS e sistemas de atendimento inteligente no WhatsApp até softwares nativos para Windows em Electron, Python e FFmpeg.
-
----
-
-### Áreas de atuação
-
-- **SaaS & Aplicações Web:** arquitetura multi-serviço em **Next.js, React, TypeScript e Tailwind CSS**, com PostgreSQL, orquestração Docker multi-cliente (`dockerode`) e painéis administrativos.
-- **IA & Automação de Atendimento:** assistentes multi-canal para **WhatsApp (Baileys)** integrados à **Google Gemini API**, com sistema de tickets, transcrição de áudios e análise de imagens/comprovantes.
-- **Desktop & Ferramentas Windows:** utilitários nativos e overlays leves com **Electron**, **Python (PyQt6)** e **FFmpeg**, focados em baixa latência e funcionamento offline.
+Trabalho construindo sistemas web, automações de WhatsApp e ferramentas desktop para Windows.
 
 ---
 
-### Projetos em Destaque
+### O que construo
+
+- **Web e SaaS:** sistemas com Next.js, React, TypeScript e PostgreSQL, rodando em containers Docker.
+- **WhatsApp e IA:** atendimento automático, leitura de áudio e imagem e envio de lembretes com Baileys e Gemini API.
+- **Desktop (Windows):** overlays e utilitários leves em Electron, Python (PyQt6) e FFmpeg que funcionam offline.
+
+---
+
+### Projetos
 
 | Projeto | Descrição | Stack | Status |
 |---|---|---|---|
-| **[JDEX Overlay](https://github.com/JonnyZ-Dev/jdex-pokedex)** | Pokédex Gaming HUD flutuante para Windows (Always On Top, opacidade em tempo real, EVs, competitivo, Megas, PT-BR/EN e banco 100% offline) | `Electron` `Python` `JavaScript` `HTML/CSS` | Público • [Download](https://github.com/JonnyZ-Dev/jdex-pokedex/releases/latest) |
-| **SoftBarber Cloud** | Plataforma SaaS multi-tenant para barbearias (App + Site): vitrine, agendador próprio, painel administrativo, gestão de mensalistas e financeiro | `Next.js` `React` `TypeScript` `Tailwind` `PostgreSQL` | Privado |
-| **SoftBarber Master** | Painel Super Admin e orquestrador Docker multi-cliente para provisionamento e gerenciamento de instâncias isoladas em produção | `Next.js` `TypeScript` `Dockerode` `PostgreSQL` `Docker` | Privado |
-| **SoftBarber WA Worker** | Serviço isolado de WhatsApp com 4 perfis de IA, atendimento automatizado, lembretes inteligentes e sincronização em tempo real | `Node.js` `TypeScript` `Baileys` `Gemini API` `PostgreSQL` | Privado |
-| **Assistente WhatsApp IA** | Ponte inteligente multi-assistente com tickets permanentes, transcrição de áudios, análise visual de fotos/comprovantes e respostas assistidas (`/ia`) | `Next.js` `TypeScript` `Baileys` `Gemini API` `SQLite` `Docker` | Privado |
-| **Studio Gravador & Editor** | Software nativo Windows para gravação de tela com hotkeys globais e editor de vídeo não-linear (NLE) em timeline com cortes e renderização rápida | `Python` `PyQt6` `FFmpeg` | Privado |
+| **[JDEX Overlay](https://github.com/JonnyZ-Dev/jdex-pokedex)** | Pokédex flutuante para consultar EVs, golpes e builds por cima do jogo sem dar Alt+Tab. Funciona offline no Windows. | `Electron` `Python` `JavaScript` `HTML/CSS` | Público • [Download](https://github.com/JonnyZ-Dev/jdex-pokedex/releases/latest) |
+| **SoftBarber Cloud** | Sistema web para barbearias com agendamento online, painel de gestão, controle de mensalistas e caixa. | `Next.js` `React` `TypeScript` `Tailwind` `PostgreSQL` | Privado |
+| **SoftBarber Master** | Painel administrativo que sobe, atualiza e monitora um container Docker para cada cliente. | `Next.js` `TypeScript` `Dockerode` `PostgreSQL` `Docker` | Privado |
+| **SoftBarber WA Worker** | Worker de WhatsApp separado do app principal para responder clientes com IA e enviar lembretes de horário. | `Node.js` `TypeScript` `Baileys` `Gemini API` `PostgreSQL` | Privado |
+| **Assistente WhatsApp IA** | Organiza conversas de WhatsApp por ticket, transcreve áudios, lê comprovantes e permite responder direto do celular. | `Next.js` `TypeScript` `Baileys` `Gemini API` `SQLite` `Docker` | Privado |
+| **Studio Gravador & Editor** | Gravador de tela e editor de vídeo para Windows com atalhos de teclado e cortes na timeline via FFmpeg. | `Python` `PyQt6` `FFmpeg` | Privado |
 
 ---
 
-### Stack Principal
+### Stack
 
 **Web & Back-end**  
 ![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6)
@@ -52,7 +52,7 @@ Desenvolvo produtos digitais completos em produção — de plataformas SaaS e s
 
 ---
 
-### Atividade no GitHub
+### GitHub
 
 <p align="left">
   <img height="155" src="https://github-readme-stats.vercel.app/api?username=JonnyZ-Dev&show_icons=true&include_all_commits=true&count_private=true&locale=pt-br&bg_color=0d1117&border_color=30363d&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9&border_radius=6" alt="Estatísticas do GitHub" />
